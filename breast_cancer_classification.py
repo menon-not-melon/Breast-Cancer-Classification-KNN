@@ -19,3 +19,6 @@ from sklearn.model_selection import train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
+
+class KNNClassifier(ClassifierMixin, BaseEstimator):
+    """A basic K-nearest-neighbors classifier using Euclidean distance."""
