@@ -22,3 +22,7 @@ from sklearn.preprocessing import StandardScaler
 
 class KNNClassifier(ClassifierMixin, BaseEstimator):
     """A basic K-nearest-neighbors classifier using Euclidean distance."""
+    
+    def __init__(self, n_neighbors=5, chunk_size=256):
+        self.n_neighbors = n_neighbors
+        self.chunk_size = chunk_size
